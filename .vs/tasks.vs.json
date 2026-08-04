@@ -1,0 +1,10 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "tarea-db_model",
+      "appliesTo": "ProyectoWeb3C/ProyectoWeb3C/Models/db_model.cs",
+      "type": "launch"
+    }
+  ]
+}

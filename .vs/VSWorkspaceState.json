@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ProyectoWeb3C",
+    "\\ProyectoWeb3C\\ProyectoWeb3C",
+    "\\ProyectoWeb3C\\ProyectoWeb3C\\App_Start",
+    "\\ProyectoWeb3C\\ProyectoWeb3C\\Controllers",
+    "\\ProyectoWeb3C\\ProyectoWeb3C\\Models",
+    "\\ProyectoWeb3C\\ProyectoWeb3C\\Views",
+    "\\ProyectoWeb3C\\ProyectoWeb3C\\Views\\Home",
+    "\\ProyectoWeb3C\\ProyectoWeb3C\\Views\\Shared"
+  ],
+  "SelectedNode": "\\ProyectoWeb3C\\ProyectoWeb3C\\Models\\User.cs",
+  "PreviewInSolutionExplorer": false
+}
